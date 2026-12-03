@@ -1,0 +1,275 @@
+/* ===== Base ===== */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  line-height: 1.6;
+  background: #f5f7fb;
+  color: #1f2937;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* ===== Encabezado ===== */
+header {
+  background: linear-gradient(135deg, #1d4ed8, #60a5fa);
+  color: white;
+  text-align: center;
+  padding: 50px 5% 40px;
+}
+
+header h1 {
+  margin: 0 0 10px;
+  font-size: 2.2rem;
+}
+
+header p {
+  margin: 0;
+  font-size: 1.1rem;
+  opacity: 0.95;
+}
+
+/* ===== Navegación ===== */
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px 30px;
+  padding: 14px 5%;
+  background: #1e3a8a;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 4px 2px;
+  border-bottom: 2px solid transparent;
+}
+
+nav a:hover {
+  border-bottom-color: #f59e0b;
+}
+
+/* ===== Contenido principal ===== */
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 30px 5% 10px;
+}
+
+main > section {
+  background: white;
+  padding: 25px 30px;
+  margin-bottom: 25px;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  scroll-margin-top: 70px;
+}
+
+h2 {
+  margin-top: 0;
+  color: #1d4ed8;
+  border-bottom: 3px solid #bfdbfe;
+  padding-bottom: 8px;
+}
+
+h3 {
+  margin: 20px 0 6px;
+  color: #1e3a8a;
+}
+
+main > h2 {
+  margin-top: 35px;
+}
+
+/* ===== Textos de práctica ===== */
+.destacado {
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: #1e3a8a;
+}
+
+.caja {
+  background: #e0f2fe;
+  border-left: 5px solid #1d4ed8;
+  padding: 14px 18px;
+  border-radius: 8px;
+  margin-top: 15px;
+}
+
+.texto-central {
+  text-align: center;
+  font-size: 1.1rem;
+}
+
+.texto-subrayado {
+  text-decoration: underline;
+  text-align: center;
+  font-size: 1.1rem;
+}
+
+/* ===== Flexbox ===== */
+.contenedor {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.contenedor > div {
+  flex: 1 1 150px;
+  padding: 25px 15px;
+  text-align: center;
+  font-weight: bold;
+  color: white;
+  border-radius: 12px;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+.caja1 {
+  background: #ef4444;
+}
+
+.caja2 {
+  background: #3b82f6;
+}
+
+.caja3 {
+  background: #f59e0b;
+}
+
+/* ===== Listas ===== */
+ul {
+  padding-left: 22px;
+  margin: 0 0 10px;
+}
+
+li {
+  margin-bottom: 4px;
+}
+
+/* ===== Enlaces ===== */
+main a {
+  color: #1d4ed8;
+  font-weight: 600;
+}
+
+main a:hover {
+  color: #f59e0b;
+}
+
+/* ===== Formulario ===== */
+form br {
+  display: none;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+input[type="text"] {
+  width: 100%;
+  max-width: 420px;
+  padding: 10px 12px;
+  margin-bottom: 15px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+input[type="text"]:focus {
+  outline: none;
+  border-color: #1d4ed8;
+  box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.2);
+}
+
+.boton {
+  background: #f59e0b;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+.boton:hover {
+  background: #d97706;
+}
+
+/* ===== Tabla ===== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  border: none;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+th,
+td {
+  padding: 12px 14px;
+  text-align: left;
+  border: none;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+th {
+  background: #1d4ed8;
+  color: white;
+}
+
+tr:nth-child(even) td {
+  background: #f1f5f9;
+}
+
+tr:hover td {
+  background: #dbeafe;
+}
+
+/* ===== Pie de página ===== */
+footer {
+  text-align: center;
+  padding: 25px 5%;
+  background: #1e3a8a;
+  color: white;
+  margin-top: 20px;
+}
+
+footer p {
+  margin: 0;
+}
+
+/* ===== Móvil ===== */
+@media (max-width: 700px) {
+  header h1 {
+    font-size: 1.6rem;
+  }
+
+  main > section {
+    padding: 20px;
+  }
+
+  table {
+    display: block;
+    overflow-x: auto;
+  }
+}
